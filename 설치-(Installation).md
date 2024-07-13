@@ -3,6 +3,7 @@
 ## 필수 사항
 
 HSToolSkin은 HSLib 플러그인이 필요합니다. HSLib을 설치한 후 HSToolSkin 설치를 진행해 주세요.
+
 [HSToolSkin 및 HSLib 설치 링크](https://discord.gg/horangstore)
 ## 호환성
 
