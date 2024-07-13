@@ -10,4 +10,4 @@ HSToolSkin은 ItemsAdder, Oraxen, PlaceholderAPI, Vault와 연동할 수 있습�
 
 ## HSToolSkin 명령어를 사용하기 위해 어떤 권한이 필요한가요?
 
-필요한 권한에 대한 자세한 정보는 [명령어 및 권한](https://github.com/username/HSToolSkin/wiki/명령어-및-권한) 페이지를 참조해 주세요.
+필요한 권한에 대한 자세한 정보는 [명령어 및 권한](https://github.com/KONGNAML/HSToolSkin/wiki/%EA%B6%8C%ED%95%9C-(Permission)) 페이지를 참조해 주세요.
